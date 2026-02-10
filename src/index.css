@@ -193,31 +193,23 @@ body {
 }
 
 .contact .contactos .iconosContactos .red{
-    min-width: 100%;
-    height: 20vh;
     display: flex;
     justify-content: center;
     align-items: center;
+    margin-top: 20%;
+}
+
+.contact .contactos .iconosContactos .red i{
+    scale: 1.2;
+    font-size: 250%;
     transition: 0.5s;
 }
 
-.contact .contactos .iconosContactos .red .link{
-    text-decoration: none;
-}
-
-.contact .contactos .iconosContactos .red .link .redes{
-    scale: 1.5;
-    font-size: 250%;
-}
-
-.contact .contactos .iconosContactos .red:hover{
-    
-    transform: translateY(-10px);
-}
 
 .contact .contactos .iconosContactos .red i:hover{
     
     color: orange;
+    transform: translateY(-10px);
 }
 
 
