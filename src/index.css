@@ -1,0 +1,292 @@
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@200;400;600;800&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    color: #EDEDED;
+}
+
+body {
+    font-family: "Atkinson Hyperlegible Mono", monospace;
+    background-color: #0a001b;
+}
+
+.mainContainer {
+    width: 100%;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: start;
+    text-align: center;
+}
+
+.principal{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    min-height: 70vh;
+    padding-top: 30px;
+}
+
+.infoMain{
+    width: 80%;
+    height: 50vh;
+}
+
+.titulo{
+    padding-top: 20px;
+    padding-bottom: 30px;
+}
+
+/* SEPARADOR !*/
+
+.separar{
+    width: 100%;
+    height: 10vh;
+    background-color: #0a001b;
+    border-bottom-left-radius: 40%;
+    border-bottom-right-radius: 40%;
+}
+
+
+
+
+/* SECTION "conocimiento" */
+
+.conocimiento{
+    width: 100%;
+    min-height: 120vh;
+    background-color: #1b073d;
+}
+
+.conocimiento .prog{
+    padding-top: 30px;
+}
+
+.skills{
+    display: grid;
+    grid-template-rows: repeat(2, 1fr);
+    gap: 100px;
+}
+
+.card{
+    width: 90%;
+    justify-self: center;
+}
+
+.conocimiento .prog .icons{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    justify-items: center;
+    align-items: center;
+    border-radius: 15px;
+    background-color: rgb(25, 18, 59);
+    box-shadow: 0px 0px 10px 0px;
+    border: 2px solid white;
+}
+
+/** Esto controla el ancho de los iconos  **/
+.icono{
+    display: grid;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    max-width: 100vh;
+    height: 30vh;
+    border-radius: 15px;
+}
+
+.conocimiento .prog .card .icons .icono i{
+    font-size: 75px;
+    justify-self: center;
+    align-self: center;
+    padding: 10px;
+    width: 100%;
+}
+
+
+/* ICONO HTML */
+
+.conocimiento .prog .card .icons .iconito{
+    transform: scale(1);
+    transition: 0.5s;
+}
+
+.conocimiento .prog .card .icons .iconito:hover{
+    transform: scale(1.4);
+}
+
+/** SECTION DE TRABAJOS **/
+
+.work{
+    width: 100%;
+    min-height: 100vh;
+}
+
+.work .separar2{
+    width: 100%;
+    height: 10vh;
+    background-color: #1b073d;
+    border-bottom-left-radius: 40%;
+    border-bottom-right-radius: 40%;
+}
+
+.work .trabajosContainer{
+    width: 100%;
+}
+
+.work .trabajosContainer .trabajosCard{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    justify-items: center;
+    gap: 15px;
+    width: 100%;
+    min-height: 100vh;
+
+}
+
+.work .trabajosContainer .trabajosCard .cardWork{
+    width: 95%;
+    padding: 15px;
+    border-radius: 5%;
+    box-shadow: 0px 0px 15px 0px;
+    background-color: #353338;
+}
+
+.cardWork img{
+    padding: 5px;
+    width: 100%;
+    border-radius: 40px;
+}
+
+.work .trabajosContainer .trabajosCard .cardWork .descripcion .funciones{
+    width: 100%;
+    justify-self: center;
+}
+
+.work .trabajosContainer .trabajosCard .cardWork .descripcion .funciones ol{
+    display: grid;
+    grid-template-rows: repeat(4, 1fr);
+    list-style-type: decimal;
+    margin-top: 10px;
+    text-align: justify;
+    justify-self: center;
+}
+
+.contact{
+    width: 100%;
+    min-height: 20vh;
+}
+
+.contact .contactos{
+    width: 100%;
+}
+
+.contact .contactos .iconosContactos{
+    width: 60%;
+    min-height: 10vh;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-self: center;
+    justify-items: center;
+}
+
+.contact .contactos .iconosContactos .red{
+    min-width: 100%;
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+}
+
+.contact .contactos .iconosContactos .red .link{
+    text-decoration: none;
+}
+
+.contact .contactos .iconosContactos .red .link .redes{
+    scale: 1.5;
+    font-size: 250%;
+}
+
+.contact .contactos .iconosContactos .red:hover{
+    
+    transform: translateY(-10px);
+}
+
+.contact .contactos .iconosContactos .red i:hover{
+    
+    color: orange;
+}
+
+
+
+
+
+
+
+/*? COPYRIGHT */
+footer{
+    width: 100%;
+    padding: 10px;
+    background-color:#0a001b;
+}
+
+/*? RESPONSIVIDAD */
+
+@media (max-width:647px){
+    .work .trabajosContainer .trabajosCard .cardWork .descripcion .funciones li{
+        font-size: 13px;
+    }
+    .cardWork img{
+        width: 100%;
+        border-radius: 30px;
+    }
+}
+
+@media (max-width:505px){
+    .work .trabajosContainer .trabajosCard .cardWork .descripcion .funciones li{
+        font-size: 10px;
+    }
+    .cardWork img{
+        width: 100%;
+        border-radius: 20px;
+    }
+}
+
+@media (max-width:556px){
+    footer .copy{
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width:450px){
+    footer .copy{
+        font-size: 0.5rem;
+    }
+}
+
+@media (max-width:405px){
+    .work .trabajosContainer .trabajosCard .cardWork .descripcion .funciones li{
+        font-size: 9px;
+    }
+    .cardWork img{
+        width: 100%;
+        border-radius: 10px;
+    }
+}
+
+@media (max-width:1267px){
+    .work .trabajosContainer .trabajosCard{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        justify-self: center;
+        gap: 30px;
+        width: 95%;
+    }
+    .skills{
+        gap: 90px;
+    }
+
+}
